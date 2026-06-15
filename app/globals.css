@@ -1,8 +1,8 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme {
   /* Font */
-  --font-sans: "Inter", sans-serif;
+  --font-sans: 'Inter', sans-serif;
 
   /* Page and surface backgrounds */
   --color-background: #f6f7fb;

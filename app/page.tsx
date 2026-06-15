@@ -1,6 +1,6 @@
 export default function Home() {
   return (
-    <div className="flex h-screen items-center justify-center">
+    <div className="bg-info-dark text-white text-3xl">
       <p>Job Pilot</p>
     </div>
   );
